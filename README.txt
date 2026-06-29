@@ -1,0 +1,1 @@
+The DriverPass project is a hypothetical web application for connecting student drivers and driving instructors. DriverPass is designed as a browser-based web application, but the frontend architecture could be packaged as a Chromium-based desktop application using Electron with minimal changes to the existing React codebase.
